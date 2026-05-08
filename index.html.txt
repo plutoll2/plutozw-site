@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PLUTO ZW</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family:Arial,sans-serif;
+background:
+linear-gradient(rgba(0,0,0,0.75),
+rgba(0,0,0,0.85)),
+url('background.jpg');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+h1{
+font-size:70px;
+margin-bottom:10px;
+text-shadow:0 0 25px cyan;
+}
+
+p{
+max-width:700px;
+font-size:20px;
+color:#ddd;
+line-height:1.6;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+padding:15px 30px;
+margin:10px;
+border:none;
+border-radius:30px;
+background:#00ffee;
+color:black;
+font-weight:bold;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px #00ffee;
+}
+
+.founder{
+margin-top:20px;
+font-size:18px;
+color:#00ffee;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>PLUTO ZW</h1>
+
+<p>
+Elite IT & ICT Solutions, Coding,
+Cybersecurity, Website Development
+& Digital Innovation.
+</p>
+
+<div class="founder">
+Founder: PLUTO DROGBA ERIC
+aka Smurkio, The Voice
+</div>
+
+<div class="buttons">
+
+<a href="mailto:plutozw@gmail.com">
+<button class="btn">
+Email Us
+</button>
+</a>
+
+<a href="https://wa.me/447539763638">
+<button class="btn">
+WhatsApp
+</button>
+</a>
+
+</div>
+
+<p>
++447539763638<br>
++447909533841<br>
+plutozw@gmail.com
+</p>
+
+</section>
+
+</body>
+</html>
